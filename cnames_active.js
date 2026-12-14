@@ -2445,6 +2445,7 @@ var cnames_active = {
   "omg": "pengjiyuan.github.io/omg",
   "omid": "omidnikrah.github.io/omid",
   "omnistorage": "x-labs-myid.github.io/omnistorage",
+  "omnisolve": "b53103b289972ddb.vercel-dns-017.com", // noCF
   "omniutils": "cname.vercel-dns.com", // noCF
   "onesecret": "kikobeats.github.io/onesecret",
   "ongaku": "anshuman-verma.github.io/ongaku",
